@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Academic Project Repository",
+  "description": "A centralized repository for storing and managing academic projects with role-based access control (RBAC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
